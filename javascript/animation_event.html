@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: black;
+        }
+        .move{
+            animation: slide 2s;
+        }
+        @keyframes slide{
+            from{transform: translateX(0px);}
+            to{transform: translateX(500px);}
+        }
+    </style>
+</head>
+<body>
+    <!-- animationstart -->
+    <div id="box" class="box"></div>
+    <button onclick="startanimation()">start</button>
+    <p id="msg"></p>
+
+    <script>
+        //animationstart
+        const box = document.getElementById("box");
+        const msg = document.getElementById("msg");
+
+        function startanimation(){
+            box.classList.add("move")
+        }
+        // box.addEventListener("animationstart",function(){
+        //     msg.textContent = "animation started";
+        // })
+
+        //animationend
+
+        // box.addEventListener("animationend",function(){
+        //     msg.textContent = "animation ended";
+        // })
+
+        //transitionend
+
+        box.addEventListener("transitionend",function(){
+            msg.textContent = "transition ended";
+        })
+    </script>
+</body>
+</html>

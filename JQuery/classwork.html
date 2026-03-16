@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .product {
+            display: none;
+            background-color: pink;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 style="color: green;">products</h2>
+
+    <div style="width: 200px; height: 200px;">
+        <p class="product">product 1</p>
+        <p class="product">product 2</p>
+        <p class="product">product 3</p>
+        <p class="product">product 4</p>
+        <p class="product">product 5</p>
+        <p class="product">product 6</p>
+
+        <button id="showbtn">show all</button>
+        <button id="hidebtn">hide all</button>
+    </div>
+
+    <script>
+        $(function () {
+            $("#showbtn").click(function () {
+                $(".product").show()
+            });
+            $("#hidebtn").click(function () {
+                $(".product").hide()
+            })
+        })
+    </script>
+</body>
+
+</html>

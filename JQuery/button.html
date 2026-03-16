@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <h1 id="title">hello button</h1>
+
+    <p class="para">paragraph 1</p>
+    <p class="para">paragraph 2</p>
+    <p class="para">paragraph 3</p>
+
+    <button id="btn">change style</button>
+
+    <script>
+        //anonymous function
+        $(function(){
+            // $("#btn").click(function(){
+            //     $("#title").css("color","red");
+            //     $(".para").css("color","blue");
+            // })
+
+            //arrow function
+            // $("#btn").click(()=>{
+            //     $("#title").css("color","red");
+            //     $(".para").css("color","blue");
+            // })
+
+            //named function
+            function updatestyle(){
+                $("#title").css("color","red");
+                 $(".para").css("color","blue");
+            }
+            $("#btn").click(updatestyle);
+        })
+    </script>
+</body>
+</html>

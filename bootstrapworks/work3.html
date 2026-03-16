@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .container-fluid {
+            background: black;
+        }
+        .hover1:hover{
+            background: white; 
+            color: black !important; 
+        }
+        .hover2:hover{
+            background: white;
+            color: black !important;
+        }
+        .hover3:hover{
+            background: white;
+            color: black !important;
+        }
+        .hover4:hover{
+            background: white;
+            color: black !important;
+        }
+        .hover5:hover{
+            background: white;
+            color: black !important;
+        }
+        .hover6:hover{
+            background: red;
+        }
+        .image{
+            display: flex;
+            margin-left: 200px;
+            margin-right: 200px;
+        }
+        .name{
+            display: flex;
+            gap: 300px;
+            padding-left: 230px;
+            padding-top: 30px;
+            
+        }
+        .black{
+            width: 100%;
+            height: 750px;
+            background: black;
+            margin-top: 100px;
+        }
+        .box{
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar fixed-top navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active hover1" aria-current="page" href="#" style="color: white;">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link hover2" href="#" style="color: white;">BAND</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link hover3" href="#" style="color: white;">TOUR</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link hover4" href="#" style="color: white;">CONTACT</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle hover5" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" style="color: white;">
+                            MORE
+                        </a>
+                        <ul class="dropdown-menu" style="color: white;">
+                            <li><a class="dropdown-item" href="#">Merchandise</a></li>
+                            <li><a class="dropdown-item" href="#">Extras</a></li>
+                            <li><a class="dropdown-item" href="#">Media</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <button type="button" style="background: black;"><i class="fa-solid fa-magnifying-glass hover6"
+                            style="color: white;"></i></button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGuOScG73C8FbTP_ij0Mq9MemC-N61sytxCg&s"
+                        class="d-block w-100" alt="..." height="560px">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Los Angels</h5>
+                        <p>We had the best time playing at venice beach!</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://nitsaholidays.in/uploads/blog/146944istockphoto-1154373387-612x612_(1).jpg"
+                        class="d-block w-100" alt="..." height="560px">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>New York</h5>
+                        <p>The atmosphere in new york is lorem ipsum.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Lf9Gg2PVNOGNW1jzzozTK8rBZlcXkPvmAg&s"
+                        class="d-block w-100" alt="..." height="560px">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Chicago</h5>
+                        <p>Thank you chicago-A night we won't forget.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+
+    <p class="text-center m-4" style="font-size: 40px;">THE BAND</p>
+    <p class="text-center">We love music</p>
+    <p class="text-center" style="padding-left: 200px; padding-right: 200px;">We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur adipiscing
+        elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+        voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+        sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor
+        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+        nisi ut aliquip ex ea commodo consequat.</p>
+
+
+        <div class="name">
+            <h4>name</h4>
+            <h4>name</h4>
+            <h4>name</h4>
+        </div>
+
+
+        <div class="image">
+            <img src="https://img.freepik.com/free-photo/man-with-camera_23-2147689324.jpg?semt=ais_hybrid&w=740&q=80" class="rounded float-start" alt="..." width="200px" height="200px">
+            <img src="https://img.freepik.com/free-photo/man-with-camera_23-2147689324.jpg?semt=ais_hybrid&w=740&q=80" class="rounded mx-auto d-block" alt="..." width="200px" height="200px">
+            <img src="https://img.freepik.com/free-photo/man-with-camera_23-2147689324.jpg?semt=ais_hybrid&w=740&q=80" class="rounded float-end" alt="..." width="200px" height="200px">
+        </div>
+
+
+        <div class="black">
+            <p class="text-center m-4" style="font-size: 40px; margin: 50px; color: white;">TOUR DATES</p>
+            <p class="text-center">Remeber to book your tickets!</p>
+
+            <ul class="list-group list-group-flush" style="padding-left: 250px; padding-right: 250px;">
+               <li class="list-group-item" style="display: flex; gap: 10px;">September
+                <p style="background: red;">sold out</p>
+               </li>
+               <li class="list-group-item" style="display: flex; gap: 10px;">October
+                <p style="background: red;">sold out</p>
+               </li>
+               <li class="list-group-item d-flex justify-content-between align-items-center">
+                November
+               <span class="badge rounded-pill" style="background: black;">3</span>
+               </li>
+            </ul>
+
+
+
+
+                      <div class="row row-cols-1 row-cols-md-3 g-3" style="margin-top: 40px; padding-left: 250px; padding-right: 250px;">
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Lights_of_Rockefeller_Center_during_sunset.jpg/1200px-Lights_of_Rockefeller_Center_during_sunset.jpg" class="card-img-top" alt="..." height="130px">
+      <div class="card-body">
+        <h5 class="card-title">New york</h5>
+        <p>Fri 27 Nov 2026</p>
+        <p class="card-text">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button type="button" style="background: black; color: white;">Buy Tickets</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/474000/474240-Left-Bank-Paris.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Paris</h5>
+        <p>Sat 28 Nov 2016</p>
+        <p class="card-text">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button type="button" style="background: black; color: white;">Buy Tickets</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/474000/474240-Left-Bank-Paris.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">San Francis</h5>
+        <p>Sun 29 Nov 2016</p>
+        <p class="card-text">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button type="button" style="background: black; color: white;">Buy Tickets</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+
+
+         <p class="text-center m-4" style="font-size: 40px;">CONTACT</p>
+         <p class="text-center">Fan? Drop a note!</p>
+
+        <div class="container" style="display: flex;">
+            <div class="row" style="padding-left: 160px;">
+              <div class="col">
+                <div class="box" style="height: 90%;">
+                    <div style="display: flex;">
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                        <p>chicago,US</p>
+                    </div>
+                    <div style="display: flex;">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>Phone: +00 151515</p>
+                    </div>
+                    <div style="display: flex;">
+                        <i class="fa-solid fa-message"></i>
+                        <p>Email: mail@mail.com</p>
+                    </div>
+                </div>
+              </div>
+          </div>
+          <div style="padding-left: 200px;">
+            <div class="mb-3" style="display: flex;">
+             <input type="name" class="form-control" id="exampleFormControlInput1" placeholder="name">
+             <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="email">
+          </div>
+          <div class="mb-3" style="display: flex;">
+             <input type="name" class="form-control" id="exampleFormControlInput1" placeholder="message">
+          </div>
+          <div class="rounded float-end"><button type="button" style="background: black; color: white;">SEND</button></div>
+
+          </div>
+         </div>
+
+
+
+         <img src="https://media.istockphoto.com/id/521228007/photo/four-road-junction-with-cars-in-paris.jpg?s=612x612&w=0&k=20&c=g84aArl8KZOwh61CwSp1MkvR8zuP4JXCUugZKrPY5MQ=" alt="" width="100%" height="700px">
+
+   
+         <p class="text-center m-4">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-snapchat"></i>
+            <i class="fa-brands fa-pinterest-p"></i>
+            <i class="fa-brands fa-twitter"></i>
+         </p>
+         <p class="text-center">powered by <a class="link-offset-2 link-underline link-underline-opacity-10" href="#">w3.css</a></p>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

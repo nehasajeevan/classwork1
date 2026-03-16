@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>key down</h2>
+    <h2>key up</h2>
+    <h2>key press</h2>
+
+    <input type="text" name="" id="input">
+    <p id="result1"></p>
+
+    <script>
+        const input = document.getElementById("input");
+        const result1 = document.getElementById("result1");
+
+        // input.addEventListener("keydown",function(event){
+        //     result1.innerText = "keydown:" + event.key;
+        // });
+
+        // input.addEventListener("keyup",function(event){
+        //     result1.innerText = "keyup:" + event.key;
+        // });
+
+        input.addEventListener("keypress",function(event){
+            result1.innerText = "keypress:" + event.key;
+        });
+    </script>
+</body>
+</html>

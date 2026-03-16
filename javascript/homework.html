@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmialJS</title>
+</head>
+
+<body>
+    <form id="loginForm">
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <button type="submit">Login</button>
+        <p id="error-message" style="color:red;"></p>
+    </form>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+        emailjs.init("zJhwOmkvZOaGeTVpR");
+
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const error = document.getElementById('error-message');
+
+            if (!email) {
+                error.innerText = "Please enter email";
+                return;
+            }
+            if (!password) {
+                error.innerText = "Please enter password";
+                return;
+            }
+
+            if (email === "admin@gmail.com" && password === "12345") {
+                const templateParams = {
+                    subject: "Login Alert",
+                    message: `User Logged In Successfully | Email: ${email} | Time: ${new Date().toLocaleString()}`
+                };
+
+                emailjs.send('service_adu7h7r', 'template_ru4haou', templateParams)
+                    .then(() => {
+                        window.location.href = "landing.html";
+                    });
+            } else {
+                error.innerText = "Invalid Credentials";
+            }
+        });
+    </script>
+</body>
+
+</html>

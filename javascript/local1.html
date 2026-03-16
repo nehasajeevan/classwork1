@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Login Page</h1>
+
+    <form id="loginform">
+        <input type="email" id="email" placeholder="enter your email"><br>
+        <input type="password" id="password" placeholder="enter your password"><br>
+        <button type="submit">Login</button>
+    </form>
+    <p id="msg"></p>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+
+        emailjs.init("zJhwOmkvZOaGeTVpR");
+
+
+        const form = document.getElementById("loginform");
+        const msg = document.getElementById("msg");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            //form validation
+            if (email === "" || password === "") {
+                msg.innertext = "please fill all fields";
+                return;
+            }
+
+            var templateParams = {
+                email:email,
+                password:password
+            };
+
+            //local storage   ==>    inspect=>application=>local storage=>link....
+            localStorage.setItem("templateParams",JSON.stringify(templateParams))
+
+            emailjs.send('service_adu7h7r', 'template_ru4haou', templateParams).then(
+                (response) => {
+                    alert("user logged in successfully");
+                },
+                (error) => {
+                    console.log('email', error);
+                },
+            );
+
+        })
+    </script>
+</body>
+
+</html>

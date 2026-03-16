@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>click</h2>
+    <h2>dblclick</h2>
+    <h2>mouse over</h2>
+    <h2>mouse out</h2>
+
+    <button id="btnclick">click me</button>
+    <button id="dbclick">double click</button>
+
+    <div id="box">hover me</div>
+
+    <script>
+        //click
+        var button = document.getElementById("btnclick");
+
+        button.addEventListener("click",function(){
+            alert("button clicked!")
+        });
+
+        //dbclick
+        button.addEventListener("dblclick",function(){
+            alert("button double clicked!")
+        });
+
+        // var dbclick = document.getElementById("dbclick");
+        // function clickbutton(){
+        //     alert("button double clicked");
+        // }
+        // dbclick.addEventListener("dblclick",clickbutton);
+        
+
+        //mouse over--------when it hovers
+        var box = document.getElementById("box");
+
+        // box.addEventListener("mouseover",function(){
+        //     box.style.backgroundColor = "orange"
+        // });
+
+        //mouse out------when mouse out from the element
+        // box.addEventListener("mouseout",function(){
+        //     box.style.backgroundColor = "red"
+        // });
+
+        //mouse down-----------green clr when click
+        // box.addEventListener("mousedown",function(){
+        //     box.style.backgroundColor = "green"
+        // });
+
+        //mouse move---------when it hovers
+        // box.addEventListener("mousemove",function(){
+        //     box.style.backgroundColor = "yellow"
+        // });
+
+        //mouse up---------when it clicks
+        // box.addEventListener("mouseup",function(){
+        //     box.style.backgroundColor = "blue"
+        // });
+
+        //mouse enter------when it hovers
+        // box.addEventListener("mouseenter",function(){
+        //     box.style.backgroundColor = "black"
+        // });
+
+        //mouse leave------when mouse leaves from the text
+        // box.addEventListener("mouseleave",function(){
+        //     box.style.backgroundColor = "green"
+        // });
+
+        //context menu----when it right clicks(menu bar opens)
+        box.addEventListener("contextmenu",function(){
+            box.style.backgroundColor = "red"
+        });
+    </script>
+</body>
+</html>

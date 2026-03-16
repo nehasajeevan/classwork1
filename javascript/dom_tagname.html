@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>getElementsBytagname</h1>
+    <span>item 1</span>
+    <span>item 2</span>
+    <span>item 3</span>
+
+    <!-- <p>paragraph 1</p>
+    <p>paragraph 2</p>
+    <p>paragraph 3</p>
+    <p>paragraph 4</p> -->
+
+
+    <div>div 1</div>
+    <div>div 2</div>
+    <div>div 3</div>
+    <div>div 4</div>
+    <div>div 5</div>
+    <div>div 6</div>
+
+    <p>hello</p>
+    <p>hiii</p>
+    <p>hello</p>
+    <p>welcome</p>
+    <p>hello</p>
+
+    <script>
+        // let x = document.getElementsByTagName("span");
+        // x[0].innerText = "first item";
+        // x[1].style.fontSize = "30px";
+        // x[2].style.color = "yellow";
+
+        //document.getElementsByTagName("span")[0].innerText = "first item";
+
+
+        //let p = document.getElementsByTagName("p");
+        // for(let i=0; i<p.length; i++){
+        //     p[i].style.color = "green";
+        // }
+
+        //using while
+        // let i = 0;
+        // while(i<p.length){
+        //     p[i].style.color = "green";
+        //     i++;
+        // }
+
+
+        // let d = document.getElementsByTagName("div");
+
+        // for(let i=0; i<d.length; i++){
+        //     if(i%2==0){
+        //         d[i].style.color = "red";
+        //     }
+        // }
+
+
+        let p = document.getElementsByTagName("p");
+        for(let i=0; i<p.length; i++){
+            if(p[i].innerText ==="hello"){
+                p[i].innerText = "hello updated";
+            }
+        }
+    </script>
+</body>
+</html>

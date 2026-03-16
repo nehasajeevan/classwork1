@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <p>one</p>
+    <p>two</p>
+    <p>three</p> -->
+
+    <h3 class="item">item 1</h3>
+    <h3 class="item">item 2</h3>
+    <h3 class="item">item 3</h3>
+    <h3 class="item">item 4</h3>
+    <h3 class="item">item 5</h3>
+    <h3 class="item">item 6</h3>
+
+    <div>
+        <p>inside div 1</p>
+        <p>inside div 2</p>
+    </div>
+    <p>outside p 1</p>
+    <div>outside div 1</div>
+
+    <script>
+        // let items = document.querySelectorAll("p");
+        // for (let i=0; i<items.length; i++){
+        //     items[i].style.color = "blue";
+        // }
+
+        // let item = document.querySelectorAll(".item");
+        // for(let i=0; i<item.length; i++){
+        //     if(i%2==0){
+        //         item[i].style.color = "green";
+        //     }
+        // }
+
+
+        let d = document.querySelectorAll("div p");
+        for(let i=0; i<d.length; i++){
+            d[i].style.color = "pink";
+        }
+    </script>
+</body>
+</html>

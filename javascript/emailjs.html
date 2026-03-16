@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>contact form</h2>
+    <form id="contactform">
+        Name : <input type="text" id="name"><br>
+        Email : <input type="email" id="email"><br>
+        Message : <br> <textarea id="message"></textarea> <br> <br>
+
+        <button type="submit">Send</button>
+    </form>
+    <p id="status"></p>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+
+    <script>
+
+        // Initialize EmailJS
+        emailjs.init("zJhwOmkvZOaGeTVpR");
+
+        const form = document.getElementById("contactform");
+        const status = document.getElementById("status");
+
+        form.addEventListener("submit",function(event){
+            event.preventDefault();
+
+            const templatevalue = {
+                name:document.getElementById("name").value,
+                email:document.getElementById("email").value,
+                message:document.getElementById("message").value
+            };
+            emailjs.send('service_adu7h7r', 'template_u1e2krr', templatevalue).then(
+                (response) => {
+                   console.log('SUCCESS!', response.status, response.text);
+                },
+                (error) => {
+                   console.log('FAILED...', error);
+                },
+            );
+        })
+    </script>
+</body>
+</html>

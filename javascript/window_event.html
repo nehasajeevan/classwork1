@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- scroll -->
+     <style>
+        body{
+            height: 2000px;
+        }
+     </style>
+</head>
+<body>
+    <!-- load -->
+     <h1>load event</h1>
+     <hr>
+
+     <!-- scroll -->
+      <h1>scroll event</h1>
+      <p id="scrolltext"></p>
+      <hr>
+
+      <!-- resize -->
+       <h1>resize event</h1>
+       <p id="size"></p>
+       <hr>
+
+    <script>
+        //load
+        window.addEventListener("load",function(){
+            alert("page fully loaded!!");
+        })
+
+        //scroll
+        window.addEventListener("scroll",function(){
+            document.getElementById("scrolltext").innerText = "you are scrolling....";
+        })
+
+        //resize
+        window.addEventListener("resize",function(){
+            document.getElementById("size").innerHTML = "width:" + window.innerWidth + "height:" + window.innerHeight;
+        })
+    </script>
+</body>
+</html>

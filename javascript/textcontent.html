@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo">text content 1
+        <span style="display: none;">text content 2</span>
+    </div>
+    <button onclick="changetext()">change text</button>
+
+    <script>
+        function changetext(){
+            document.getElementById("demo").textContent = "new text content";
+        }
+    </script>
+</body>
+</html>

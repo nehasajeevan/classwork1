@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- submit -->
+    <form id="forms">
+        <input type="text" id="username">
+        <button type="submit">submit</button>
+    </form>
+    <p id="result"></p>
+
+    <!-- input -->
+     <input type="text" id="inputbox">
+     <p id="result1"></p>
+
+     <!-- change -->
+      <select id="course">
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JS</option>
+      </select>
+      <p id="selected"></p>
+
+      <!-- focus -->
+       <input type="text" id="focusinput"><br>
+
+       <!-- blur -->
+        <input type="text" id="blurinput">
+
+    <script>
+        //submit
+        const form = document.getElementById("forms");
+        const result = document.getElementById("result");
+
+        form.addEventListener("submit",function(event){
+            event.preventDefault();
+            let name = document.getElementById("username").value;
+            result.innerText = "hello" + name;
+        });
+
+        //input
+        let input = document.getElementById("inputbox");
+        let r = document.getElementById("result1");
+
+        input.addEventListener("input",function(){
+            r.innerText = input.value;
+        });
+
+        //change
+        let c = document.getElementById("course");
+        let s = document.getElementById("selected");
+
+        c.addEventListener("change",function(){
+            s.innerText = "selected:" + c.value;
+        });
+
+        //focus
+        let f = document.getElementById("focusinput");
+        
+        function focusfunction(){
+            this.style.backgroundColor = "yellow";
+        }
+        f.addEventListener("focus",focusfunction);
+
+        //blur
+        let b = document.getElementById("blurinput");
+
+        function blurfunction(){
+            this.style.backgroundColor = "black";
+        }
+        b.addEventListener("blur",blurfunction);
+    </script>
+</body>
+</html>

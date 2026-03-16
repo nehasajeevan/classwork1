@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form id="myform">
+        <label>Name :</label>
+        <input type="text" id="name"><br>
+        <span id="nameerror" class="error"></span><br>
+
+        <label>Email :</label>
+        <input type="email" id="email"><br>
+        <span id="emailerror" class="error"></span><br>
+
+        <label>password :</label>
+        <input type="password" id="password"><br>
+        <span id="passworderror" class="errr"></span><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p id="successmessage" class="success"></p>
+
+    <script>
+        const form = document.getElementById("myform");
+
+        form.addEventListener("submit",function(event){
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+            let successmessage = document.getElementById("successmessage");
+
+            let nameerror = document.getElementById("nameerror");
+            let emailerror = document.getElementById("emailerror");
+            let passworderror = document.getElementById("passworderror");
+
+            let isvalid = true;
+            if(name===""){
+                nameerror.innerHTML = "name is required";
+                isvalid = false;
+            }
+            var namepattern = /^[A-Za-z ]+$/;
+            if(!namepattern.test(name)){
+                nameerror.innerHTML = "alphabets only";
+                isvalid = false;
+            }
+            if(email===""){
+                emailerror.innerHTML = "email is required";
+                isvalid = false;
+            }
+            if(password===""){
+                passworderror.innerHTML = "password is required";
+                isvalid = false;
+            }
+            if(password.length < 6){
+                passworderror.innerHTML = "password must be more than 6 characters";
+                isvalid = false;
+            }
+            if(password.includes("@","#","!")){
+                isvalid = true;
+            }else{
+                passworderror.innerHTML = "password must contain '@','#','!'";
+            }
+
+            if(isvalid){
+                successmessage.innerHTML = "Registration successfull";
+            }
+        })
+    </script>
+</body>
+</html>

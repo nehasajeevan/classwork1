@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="intext"></p>
+    <p id="inhtml"></p>
+
+    <script>
+        //print all elements inside ""
+        document.getElementById("intext").innerText="<b>inner Text</b>";
+
+        //print only elements inside the html tag
+        document.getElementById("inhtml").innerHTML="<b>inner HTML</b>";
+    </script>
+</body>
+</html>

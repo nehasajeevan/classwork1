@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="box">item 1</p>
+    <p class="box">item 2</p>
+    <p class="box">item 3</p>
+    <p class="box">item 4</p>
+
+    <button onclick="changetext()">change text</button>
+    <button onclick="changecolor()">changecolor</button>
+    <button onclick="hidetext()">hide text</button>
+
+    <script>
+        function changetext(){
+            let x = document.getElementsByClassName("box");
+            for(let i=0; i<x.length; i++){
+                x[i].innerText = "updated text";
+            }
+        }
+        function changecolor(){
+            let y = document.getElementsByClassName("box");
+            for(let i=0; i<y.length; i++){
+                y[i].style.color = "yellow";
+            }
+        }
+        function hidetext(){
+            let z = document.getElementsByClassName("box");
+            z[1].style.display = "none";
+        }
+    </script>
+</body>
+</html>

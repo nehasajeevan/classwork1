@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .delete{
+            color: red;
+            padding: 8px;
+            cursor: pointer;
+        }
+        li{
+            padding: 8px;
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+    <center><h2>To-Do list</h2></center>
+
+    <input type="text" id="task" placeholder="enter task">
+    <button id="addbtn">Add task</button>
+
+    <ul id="tasklist"></ul>
+
+    <script>
+        $(function(){
+            $("#addbtn").click(function(){
+                var task = $("#task").val();
+
+                if(task != ""){
+                    $("#tasklist").append("<li>"+task+"<span class='delete'>Delete</span></li>")
+                    $("#task").val("");
+                }
+            });
+            $("#tasklist").on("click",".delete",function(){
+                $(this).parent().remove();
+            })
+        })
+    </script>
+</body>
+</html>

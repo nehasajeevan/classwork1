@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .error{
+            color: red;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h2>registration form</h2>
+
+    <form id="myform">
+        name: <input type="text" id="name">
+        <p id="nameerror" class="error"></p> <br>
+        Email: <input type="email" id="email">
+        <p id="emailerror" class="error"></p> <br>
+        password: <input type="password" id="password">
+        <p id="passworderror" class="error"></p> <br>
+
+        <button type="submit">submit</button>
+    </form>
+
+    <script>
+        $(function(){
+            $("#myform").submit(function(e){
+                e.preventDefault();
+
+                var name = $("#name").val();
+                var email = $("#email").val();
+                var password = $("#password").val();
+
+                var valid = true;
+
+                if(name == ""){
+                    $("#nameerror").text("name is required")
+                    valid = false;
+                }else{
+                    $("#nameerror").text("");
+                }
+                if(email == ""){
+                    $("#emailerror").text("email is required")
+                    valid = false;
+                }else{
+                    $("#emailerror").text("");
+                }
+                if(password == ""){
+                    $("#passworderror").text("password is required")
+                    valid = false;
+                }else{
+                    $("#passworderror").text("");
+                }
+                if(valid){
+                    alert("form submitted successfully");
+                }
+            })
+        })
+    </script>
+</body>
+</html>

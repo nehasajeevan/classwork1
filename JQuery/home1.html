@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <h1 id="title">hello world</h1>
+
+    <div id="box">
+        <ul id="one">
+            <li class="aa">HTML</li>
+            <li class="aa">CSS</li>
+            <li class="aa">Javascript</li>
+            <li class="aa">Jquery</li>
+        </ul>
+    </div>
+    <script>
+        $(function(){
+            $("#box").css({
+                "border-radius":"20%",
+                "background-color":"yellow"
+            });
+            $(".aa").css({
+                "color":"red",
+                "font-size":"20px",
+            });
+        })
+    </script>
+</body>
+</html>

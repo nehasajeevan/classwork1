@@ -1,0 +1,41 @@
+header{
+    display: flex;
+}
+.image{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.nav1{
+    background-color: lightblue;
+}
+.para{
+    padding-right: 100px;
+}
+.para1{
+    padding-right: 100px;
+}
+.hover1:hover{
+    background: white;
+}
+.hover2:hover{
+    background: white;
+}
+.hover3:hover{
+    background: white;
+}
+.hover4:hover{
+    background: white;
+}
+.logo{
+    padding-left: 500px;
+    padding-top: 100px;
+    padding-bottom: 40px;
+}
+.frame{
+    padding-top: 20px;
+    padding-left: 50px;
+}
+.ifr{
+    padding-top: 40px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- play -->
+     <h1>play event</h1>
+    <audio src="sample.mp3" controls id="myaudio"></audio>
+    <p id="msg"></p>
+    <hr>
+
+    <!-- pause -->
+
+    <!-- ended -->
+
+    <!-- volumechange -->
+
+    <script>
+        //play
+        const audios = document.getElementById("myaudio");
+        const msg = document.getElementById("msg");
+
+        // audios.addEventListener("play",function(){
+        //     msg.textContent = "audio started playing!!!!!";
+        // })
+
+
+        //pause
+
+        // audios.addEventListener("pause",function(){
+        //     msg.textContent = "audio paused!!!...";
+        // })
+
+
+        //ended
+
+        // audios.addEventListener("ended",function(){
+        //     msg.textContent = "audio finished!!!!!";
+        // })
+
+        //volumechange
+        audios.addEventListener("volumechange",function(){
+            msg.textContent = "audio volume changed!!!!!";
+        })
+    </script>
+</body>
+</html>
